@@ -1,0 +1,16 @@
+# Hugging Face 数据集列表
+# 格式：每行一个数据集名称
+# 注释行以 # 开头
+
+# 常用数据集示例（注释掉的示例）
+# imdb
+# glue
+# squad
+# cnndailymail
+# e2e_nlg
+# xsum
+
+# 实际需要下载的数据集（取消注释以启用）
+# lambada
+# openwebtext
+# BookCorpus
